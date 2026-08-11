@@ -1,0 +1,7 @@
+Server running on port 3000
+Error reading file: /Users/user3/Documents/Docker_test/public/index.html [Error: ENOENT: no such file or directory, open '/Users/user3/Documents/Docker_test/public/index.html'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/Users/user3/Documents/Docker_test/public/index.html'
+}
