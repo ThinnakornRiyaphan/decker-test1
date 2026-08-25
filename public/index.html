@@ -1,13 +1,16 @@
 <!DOCTYPE html>
 <html lang="th">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="เว็บไซต์ตัวอย่างระบบ Docker และเว็บแอปพลิเคชันยุคใหม่ พร้อมเมนูนำทางและดีไซน์ Responsive สวยงาม">
-    <title>หน้าแรก | Docker Test Application</title>
+    <meta name="description"
+        content="แผนกวิชาเทคโนโลยีสารสนเทศ วิทยาลัยอาชีวศึกษานครศรีธรรมราช มุ่งเน้นการสร้างนักเทคโนโลยีสารสนเทศมืออาชีพ พัฒนาโดย ธินกร ริยาพันธ์">
+    <title>หน้าแรก | แผนกวิชาเทคโนโลยีสารสนเทศ วิทยาลัยอาชีวศึกษานครศรีธรรมราช</title>
     <!-- Relative CSS path for direct file open and server mode -->
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
     <!-- Ambient Floating Orbs -->
@@ -20,34 +23,66 @@
             <!-- Brand Logo -->
             <a href="index.html" class="nav-brand" id="brand-logo-link">
                 <div class="brand-icon">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                        <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
-                        <polyline points="2 17 12 22 22 17"></polyline>
-                        <polyline points="2 12 12 17 22 12"></polyline>
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                        <line x1="8" y1="21" x2="16" y2="21"></line>
+                        <line x1="12" y1="17" x2="12" y2="21"></line>
                     </svg>
                 </div>
-                <span class="brand-text">DOCKER<span>APP</span></span>
+                <span class="brand-text">IT<span>NVC</span></span>
             </a>
 
-            <!-- Desktop Navigation Menu (2 Main Items) -->
+            <!-- Desktop Navigation Menu -->
             <div class="nav-menu-wrapper desktop-only">
                 <ul class="nav-links" id="desktop-nav-menu">
                     <li class="nav-item">
-                        <a href="index.html" class="nav-link active" id="nav-item-home">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
-                                <polyline points="9 22 9 12 15 12 15 22"/>
+                        <a href="index.html#home" class="nav-link active" id="nav-item-home">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                                <polyline points="9 22 9 12 15 12 15 22" />
                             </svg>
                             <span>หน้าแรก</span>
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="about.html" class="nav-link" id="nav-item-about">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/>
-                                <circle cx="12" cy="7" r="4"/>
+                        <a href="index.html#curriculum" class="nav-link" id="nav-item-curriculum">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
                             </svg>
-                            <span>หน้าเกี่ยวกับฉัน</span>
+                            <span>หลักสูตร</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="index.html#labs" class="nav-link" id="nav-item-labs">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+                            </svg>
+                            <span>ห้องปฏิบัติการ</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link" id="nav-item-developer">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                                <circle cx="12" cy="7" r="4" />
+                            </svg>
+                            <span>ผู้พัฒนา (ธินกร)</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="index.html#contact" class="nav-link" id="nav-item-contact">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                            </svg>
+                            <span>ติดต่อเรา</span>
                         </a>
                     </li>
                 </ul>
@@ -58,11 +93,12 @@
             <!-- Status Indicator Badge -->
             <div class="nav-badge desktop-only" id="status-badge">
                 <span class="pulse-dot"></span>
-                <span>Docker Active</span>
+                <span>อาชีวศึกษานครศรีธรรมราช</span>
             </div>
 
             <!-- Mobile Hamburger Toggle Button -->
-            <button class="hamburger-btn" id="mobile-hamburger-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+            <button class="hamburger-btn" id="mobile-hamburger-btn" aria-label="Toggle navigation menu"
+                aria-expanded="false">
                 <span class="hamburger-line line-top"></span>
                 <span class="hamburger-line line-middle"></span>
                 <span class="hamburger-line line-bottom"></span>
@@ -74,21 +110,52 @@
     <div class="mobile-drawer" id="mobile-drawer-menu">
         <ul class="mobile-drawer-links">
             <li>
-                <a href="index.html" class="mobile-drawer-link active" id="mobile-nav-home">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
-                        <polyline points="9 22 9 12 15 12 15 22"/>
+                <a href="index.html#home" class="mobile-drawer-link active" id="mobile-nav-home">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                        <polyline points="9 22 9 12 15 12 15 22" />
                     </svg>
                     <span>หน้าแรก (Home)</span>
                 </a>
             </li>
             <li>
-                <a href="about.html" class="mobile-drawer-link" id="mobile-nav-about">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/>
-                        <circle cx="12" cy="7" r="4"/>
+                <a href="index.html#curriculum" class="mobile-drawer-link" id="mobile-nav-curriculum">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
                     </svg>
-                    <span>หน้าเกี่ยวกับฉัน (About Me)</span>
+                    <span>หลักสูตรการเรียน (Curriculum)</span>
+                </a>
+            </li>
+            <li>
+                <a href="index.html#labs" class="mobile-drawer-link" id="mobile-nav-labs">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+                    </svg>
+                    <span>ห้องปฏิบัติการ (Labs)</span>
+                </a>
+            </li>
+            <li>
+                <a href="about.html" class="mobile-drawer-link" id="mobile-nav-developer">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                        <circle cx="12" cy="7" r="4" />
+                    </svg>
+                    <span>ผู้พัฒนา: ธินกร ริยาพันธ์ (Developer Profile)</span>
+                </a>
+            </li>
+            <li>
+                <a href="index.html#contact" class="mobile-drawer-link" id="mobile-nav-contact">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                    </svg>
+                    <span>ติดต่อเรา (Contact Us)</span>
                 </a>
             </li>
         </ul>
@@ -96,70 +163,559 @@
 
     <!-- Main Content Area -->
     <main class="main-content" id="main-content">
-        
-        <!-- Section 1: หน้าแรก (Home) -->
+
+        <!-- Hero Section -->
         <section class="hero-section" id="home">
             <div class="container">
                 <div class="hero-card" id="hero-card">
                     <div class="hero-badge" id="hero-badge">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5">
                             <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
                         </svg>
-                        <span>Docker Web Application</span>
+                        <span>แผนกวิชาเทคโนโลยีสารสนเทศ | IT Department</span>
                     </div>
 
                     <h1 class="hero-title">
-                        ยินดีต้อนรับสู่ <br>
-                        <span class="gradient-text">เว็บไซต์ Docker EIEI</span>
+                        แผนกวิชาเทคโนโลยีสารสนเทศ <br>
+                        <span class="gradient-text">วิทยาลัยอาชีวศึกษานครศรีธรรมราช</span>
                     </h1>
 
                     <p class="hero-description">
-                        ระบบเว็บแอปพลิเคชันยุคใหม่ พร้อม Navbar แก้วแบบ Glassmorphism Responsive ปรับแต่งสไตล์ระดับพรีเมียม และระบบโต้ตอบอนิเมชันสุดลื่นไหล
+                        มุ่งมั่นสร้างสรรค์นวัตกรรมดิจิทัล พัฒนาทักษะโปรแกรมมิ่ง ระบบเครือข่าย สื่อมัลติมีเดีย
+                        และคลาวด์คอมพิวติ้ง สู่ความเป็นมืออาชีพในยุคดิจิทัล 4.0
                     </p>
 
                     <div class="hero-buttons">
-                        <a href="about.html" class="btn btn-primary" id="btn-explore-about">
-                            <span>สำรวจหน้าเกี่ยวกับฉัน</span>
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <a href="#curriculum" class="btn btn-primary" id="btn-explore-curriculum">
+                            <span>สำรวจหลักสูตรการเรียน</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
                                 <line x1="5" y1="12" x2="19" y2="12"></line>
                                 <polyline points="12 5 19 12 12 19"></polyline>
                             </svg>
                         </a>
+                        <a href="about.html" class="btn btn-secondary" id="btn-developer-profile">
+                            <span>👨‍💻 ผู้พัฒนา: ธินกร ริยาพันธ์</span>
+                        </a>
                     </div>
 
-                    <!-- Feature Cards -->
-                    <div class="feature-grid">
-                        <div class="feature-card" id="feature-card-1">
-                            <div class="feature-icon">
-                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-                                </svg>
+                    <!-- Department Stat Counters -->
+                    <div class="stats-grid" id="dept-stats-grid">
+                        <div class="stat-box">
+                            <div class="stat-number">2 หลักสูตร</div>
+                            <div class="stat-label">ระดับ ปวช. และ ปวส.</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-number">100% Practical</div>
+                            <div class="stat-label">เน้นการลงมือปฏิบัติจริง</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-number">95%+</div>
+                            <div class="stat-label">อัตราการได้งานและเรียนต่อ</div>
+                        </div>
+                    </div>
+
+                    <!-- Modern Showcase Banner Image -->
+                    <div class="hero-image-wrapper">
+                        <img src="images/it_hero_banner.png"
+                            alt="บรรยากาศห้องปฏิบัติการแผนกวิชาสารสนเทศ วิทยาลัยอาชีวศึกษานครศรีธรรมราช"
+                            id="hero-banner-img">
+                        <div class="hero-image-overlay">
+                            <div class="hero-image-caption">
+                                <h4>ห้องปฏิบัติการเทคโนโลยีสารสนเทศ & นวัตกรรมดิจิทัล</h4>
+                                <p>บรรยากาศการเรียนการสอนยุคใหม่
+                                    พร้อมเครื่องคอมพิวเตอร์และอุปกรณ์เครือข่ายประสิทธิภาพสูง</p>
                             </div>
-                            <h3 class="feature-title">Responsive Navbar</h3>
-                            <p class="feature-desc">รองรับการแสดงผลทุกขนาดหน้าจอ ทั้ง Desktop, Tablet และ Mobile Drawer เมนูย่อขยายสุดสมูท</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Developer Profile Showcase Section -->
+        <section class="section-container" id="developer-showcase">
+            <div class="container">
+                <div class="hero-card" style="padding: 36px 32px; border-color: rgba(99, 102, 241, 0.35);">
+                    <div class="about-hero-grid" style="grid-template-columns: 220px 1fr;">
+                        <div class="profile-avatar-wrapper">
+                            <div class="avatar-ring" style="width: 160px; height: 160px;">
+                                <div class="avatar-img-inner">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                        <circle cx="12" cy="7" r="4"></circle>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="profile-name-tag" style="font-size: 1.25rem; margin-top: 12px;">ธินกร ริยาพันธ์
+                            </div>
+                            <div class="profile-sub-tag" style="font-size: 0.85rem;">Full-Stack Developer</div>
+                        </div>
+                        <div style="text-align: left;">
+                            <span class="section-subtitle">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                    </polygon>
+                                </svg>
+                                ผู้พัฒนาเว็บไซต์ (Developer Profile)
+                            </span>
+                            <h3
+                                style="font-family: var(--font-heading); font-size: 1.8rem; font-weight: 800; margin-bottom: 12px; color: var(--text-main);">
+                                ธินกร ริยาพันธ์ <span class="gradient-text-alt">(Thinnakorn Riyaphan)</span>
+                            </h3>
+                            <p
+                                style="color: var(--text-muted); font-size: 0.98rem; line-height: 1.6; margin-bottom: 20px;">
+                                ผู้พัฒนาและออกแบบเว็บไซต์ทางการของแผนกวิชาเทคโนโลยีสารสนเทศ
+                                วิทยาลัยอาชีวศึกษานครศรีธรรมราช รังสรรค์ด้วยความปราณีตสไตล์ Modern Glassmorphism
+                                บนสถาปัตยกรรม Node.js และ Docker Container เพื่อประสิทธิภาพที่ดีเยี่ยมบนทุกอุปกรณ์
+                            </p>
+                            <div class="skill-tags">
+                                <span class="skill-tag">👨‍💻 ธินกร ริยาพันธ์</span>
+                                <span class="skill-tag">⚡ Full-Stack Developer</span>
+                                <span class="skill-tag">🎓 อาชีวศึกษานครศรีธรรมราช</span>
+                                <span class="skill-tag">🐳 Docker Ready</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Department & Vision Section -->
+        <section class="section-container" id="about-dept">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <path d="M12 16v-4"></path>
+                            <path d="M12 8h.01"></path>
+                        </svg>
+                        เกี่ยวกับแผนกวิชา
+                    </span>
+                    <h2 class="section-title">ปรัชญาและวิสัยทัศน์แผนกสารสนเทศ</h2>
+                    <p class="section-desc">มุ่งเน้นการจัดการเรียนการสอนสายวิชาชีพที่ก้าวทันเทคโนโลยี
+                        ร่วมมือกับสถานประกอบการเพื่อให้นักเรียนนักศึกษามีทักษะตรงตามต้องการของตลาดแรงงาน</p>
+                </div>
+
+                <div class="feature-grid">
+                    <div class="feature-card" id="vision-card-1">
+                        <div class="feature-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">ปรัชญาแผนกวิชา</h3>
+                        <p class="feature-desc">"ทักษะเยี่ยม เปี่ยมคุณธรรม ล้ำหน้าเทคโนโลยี สู่สังคมดิจิทัล"
+                            มุ่งสร้างบุคลากรที่มีความเชี่ยวชาญควบคู่กับจรรยาบรรณวิชาชีพ</p>
+                    </div>
+
+                    <div class="feature-card" id="vision-card-2">
+                        <div class="feature-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <circle cx="12" cy="12" r="10" />
+                                <line x1="2" y1="12" x2="22" y2="12" />
+                                <path
+                                    d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">วิสัยทัศน์ (Vision)</h3>
+                        <p class="feature-desc">เป็นศูนย์กลางการจัดการศึกษาเทคโนโลยีสารสนเทศระดับชั้นนำ
+                            ผลิตนักเทคโนโลยีสารสนเทศที่มีสมรรถนะสูงตอบโจทย์เศรษฐกิจดิจิทัล</p>
+                    </div>
+
+                    <div class="feature-card" id="vision-card-3">
+                        <div class="feature-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">พันธกิจ (Mission)</h3>
+                        <p class="feature-desc">พัฒนาหลักสูตรฐานสมรรถนะ ส่งเสริมการแข่งขันทักษะวิชาชีพ การวิจัยนวัตกรรม
+                            และสร้างความร่วมมือกับภาคอุตสาหกรรมไอที</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Curriculum Courses Section -->
+        <section class="section-container" id="curriculum">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+                        </svg>
+                        หลักสูตรการศึกษา
+                    </span>
+                    <h2 class="section-title">หลักสูตรที่เปิดสอนในแผนกวิชา</h2>
+                    <p class="section-desc">เรามีหลักสูตรการเรียนรู้ตั้งแต่ระดับพื้นฐานไปจนถึงระดับสูง
+                        ครอบคลุมทั้งสายงานซอฟต์แวร์ เครือข่าย และสื่อดิจิทัล</p>
+                </div>
+
+                <div class="curriculum-grid">
+                    <!-- Course 1: ปวช. -->
+                    <div class="curriculum-card" id="course-pvc">
+                        <div class="curriculum-header">
+                            <span class="curriculum-level-badge level-pvc">ระดับ ปวช. (3 ปี)</span>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C084FC"
+                                stroke-width="2">
+                                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                            </svg>
+                        </div>
+                        <h3 class="curriculum-title">ประกาศนียบัตรวิชาชีพ สาขาวิชาเทคโนโลยีสารสนเทศ</h3>
+                        <p class="curriculum-desc">สำหรับผู้จบ ม.3 มุ่งเน้นการวางรากฐานคอมพิวเตอร์
+                            การเขียนโปรแกรมเบื้องต้น การจัดทำเว็บ และงานบริการไอทีพื้นฐาน</p>
+
+                        <ul class="curriculum-list">
+                            <li class="curriculum-item">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                                <span>พื้นฐานการเขียนโปรแกรม (Python, HTML, CSS, JavaScript)</span>
+                            </li>
+                            <li class="curriculum-item">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                                <span>ระบบเครือข่ายคอมพิวเตอร์และระบบปฏิบัติการ (Network Fundamentals)</span>
+                            </li>
+                            <li class="curriculum-item">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                                <span>การออกแบบกราฟิกเบื้องต้นและสื่อดิจิทัล</span>
+                            </li>
+                            <li class="curriculum-item">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                                <span>การซ่อมบำรุงและประกอบคอมพิวเตอร์ (Hardware & IT Support)</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Course 2: ปวส. -->
+                    <div class="curriculum-card" id="course-pvs">
+                        <div class="curriculum-header">
+                            <span class="curriculum-level-badge level-pvs">ระดับ ปวส. (2 ปี)</span>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#67E8F9"
+                                stroke-width="2">
+                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
+                                <line x1="8" y1="21" x2="16" y2="21" />
+                                <line x1="12" y1="17" x2="12" y2="21" />
+                            </svg>
+                        </div>
+                        <h3 class="curriculum-title">ประกาศนียบัตรวิชาชีพชั้นสูง สาขาวิชาเทคโนโลยีสารสนเทศ</h3>
+                        <p class="curriculum-desc">สำหรับผู้จบ ปวช. หรือ ม.6 เน้นการพัฒนาโปรแกรมระดับสูง เว็บแอปพลิเคชัน
+                            คลาวด์ และระบบฐานข้อมูลองค์กร</p>
+
+                        <ul class="curriculum-list">
+                            <li class="curriculum-item">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                                <span>การพัฒนา Full-Stack Web & Mobile Applications</span>
+                            </li>
+                            <li class="curriculum-item">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                                <span>ระบบฐานข้อมูลและการบริหารจัดการข้อมูล (SQL / NoSQL)</span>
+                            </li>
+                            <li class="curriculum-item">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                                <span>ระบบคลาวด์และความปลอดภัยไซเบอร์ (Cloud & Cyber Security)</span>
+                            </li>
+                            <li class="curriculum-item">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                                <span>โครงงานนวัตกรรมไอทีและการฝึกงานในสถานประกอบการชั้นนำ</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Facilities & Labs Section -->
+        <section class="section-container" id="labs">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
+                            <line x1="8" y1="21" x2="16" y2="21" />
+                            <line x1="12" y1="17" x2="12" y2="21" />
+                        </svg>
+                        ห้องปฏิบัติการ & อุปกรณ์
+                    </span>
+                    <h2 class="section-title">สิ่งอำนวยความสะดวกและแล็บการเรียนรู้</h2>
+                    <p class="section-desc">ห้องปฏิบัติการคอมพิวเตอร์พร้อมระบบเครือข่ายความเร็วสูง
+                        รองรับการปฏิบัติงานจริงและทดสอบนวัตกรรม</p>
+                </div>
+
+                <div class="facility-grid">
+                    <div class="facility-card" id="lab-1">
+                        <div class="facility-icon">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="16 18 22 12 16 6"></polyline>
+                                <polyline points="8 6 2 12 8 18"></polyline>
+                            </svg>
+                        </div>
+                        <h3 class="facility-title">Software Development Studio</h3>
+                        <p class="facility-desc">ห้องปฏิบัติการซอฟต์แวร์ ติดตั้งโปรแกรมพัฒนาเว็บ โมบายแอปพลิเคชัน และ
+                            IDE ระดับอุตสาหกรรม</p>
+                    </div>
+
+                    <div class="facility-card" id="lab-2">
+                        <div class="facility-icon">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+                                <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                                <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                                <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                            </svg>
+                        </div>
+                        <h3 class="facility-title">Network & Server Lab</h3>
+                        <p class="facility-desc">แล็บจำลองระบบเครือข่าย Cisco Router, Switch, Server Hardware
+                            และระบบคลาวด์เสมือน</p>
+                    </div>
+
+                    <div class="facility-card" id="lab-3">
+                        <div class="facility-icon">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+                                <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+                                <path d="M2 2l7.586 7.586"></path>
+                                <circle cx="11" cy="11" r="2"></circle>
+                            </svg>
+                        </div>
+                        <h3 class="facility-title">Digital Media & Graphic Studio</h3>
+                        <p class="facility-desc">เพียบพร้อมด้วยเครื่องคอมพิวเตอร์ประมวลผลกราฟิก ซอฟต์แวร์ออกแบบ 2D/3D
+                            และงานตัดต่อวิดีโอ</p>
+                    </div>
+
+                    <div class="facility-card" id="lab-4">
+                        <div class="facility-icon">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                                <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+                            </svg>
+                        </div>
+                        <h3 class="facility-title">Hardware & IoT Innovation Lab</h3>
+                        <p class="facility-desc">ชุดเครื่องมือทดลองสมองกลฝังตัว ไมโครคอนโทรลเลอร์ (ESP32, Arduino)
+                            และเซนเซอร์อินเทอร์เน็ตแห่งสรรพสิ่ง</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Career Pathways Section -->
+        <section class="section-container" id="careers">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                            <polyline points="22 4 12 14.01 9 11.01" />
+                        </svg>
+                        โอกาสในอนาคต
+                    </span>
+                    <h2 class="section-title">แนวทางการประกอบอาชีพหลังสำเร็จการศึกษา</h2>
+                    <p class="section-desc">ผู้สำเร็จการศึกษาจากแผนกวิชาเทคโนโลยีสารสนเทศ
+                        สามารถเข้าสู่สายงานยอดนิยมในอุตสาหกรรมดิจิทัลได้หลากหลาย</p>
+                </div>
+
+                <div class="career-grid">
+                    <div class="career-card">
+                        <div class="career-icon-box">💻</div>
+                        <h4 class="career-title">Web & Mobile Developer</h4>
+                        <p class="career-desc">นักพัฒนาเว็บไซต์และแอปพลิเคชันบนมือถือ</p>
+                    </div>
+                    <div class="career-card">
+                        <div class="career-icon-box">🌐</div>
+                        <h4 class="career-title">Network Engineer</h4>
+                        <p class="career-desc">ผู้เชี่ยวชาญและดูแลระบบเครือข่ายคอมพิวเตอร์</p>
+                    </div>
+                    <div class="career-card">
+                        <div class="career-icon-box">🛠️</div>
+                        <h4 class="career-title">IT Support Specialist</h4>
+                        <p class="career-desc">เจ้าหน้าที่สนับสนุนและแก้ปัญหาด้านเทคโนโลยีสารสนเทศ</p>
+                    </div>
+                    <div class="career-card">
+                        <div class="career-icon-box">🎨</div>
+                        <h4 class="career-title">UI/UX & Graphic Designer</h4>
+                        <p class="career-desc">นักออกแบบส่วนติดต่อผู้ใช้และสื่อดิจิทัล</p>
+                    </div>
+                    <div class="career-card">
+                        <div class="career-icon-box">🗄️</div>
+                        <h4 class="career-title">Database Administrator</h4>
+                        <p class="career-desc">ผู้ดูแลและบริหารจัดการระบบฐานข้อมูลองค์กร</p>
+                    </div>
+                    <div class="career-card">
+                        <div class="career-icon-box">🚀</div>
+                        <h4 class="career-title">Digital Entrepreneur</h4>
+                        <p class="career-desc">ผู้ประกอบการธุรกิจเทคโนโลยีดิจิทัลและฟรีแลนซ์</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section class="section-container" id="achievements">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <circle cx="12" cy="8" r="7" />
+                            <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88" />
+                        </svg>
+                        ความภาคภูมิใจ
+                    </span>
+                    <h2 class="section-title">ผลงานและกิจกรรมเด่นของแผนกวิชา</h2>
+                    <p class="section-desc">
+                        นักเรียนนักศึกษาแผนกสารสนเทศสร้างชื่อเสียงด้วยรางวัลการแข่งขันทักษะวิชาชีพระดับภาคและระดับชาติอย่างต่อเนื่อง
+                    </p>
+                </div>
+
+                <div class="achievement-grid">
+                    <div class="achievement-card">
+                        <span class="achievement-tag">แข่งขันทักษะวิชาชีพ</span>
+                        <h3 class="achievement-title">รางวัลการพัฒนาเว็บไซต์และระบบซอฟต์แวร์</h3>
+                        <p class="achievement-desc">
+                            คว้ารางวัลชนะเลิศและรองชนะเลิศการแข่งขันทักษะการพัฒนาเว็บไซต์และการเขียนโปรแกรมระดับภาคใต้
+                        </p>
+                    </div>
+
+                    <div class="achievement-card">
+                        <span class="achievement-tag">สิ่งประดิษฐ์คนรุ่นใหม่</span>
+                        <h3 class="achievement-title">นวัตกรรมระบบไอทีและแอปพลิเคชันชุมชน</h3>
+                        <p class="achievement-desc">
+                            พัฒนานวัตกรรมแอปพลิเคชันเพื่อส่งเสริมการท่องเที่ยวและบริการชุมชนในจังหวัดนครศรีธรรมราช</p>
+                    </div>
+
+                    <div class="achievement-card">
+                        <span class="achievement-tag">ความร่วมมือสถานประกอบการ</span>
+                        <h3 class="achievement-title">โครงการฝึกงานกับบริษัทเทคโนโลยีชั้นนำ</h3>
+                        <p class="achievement-desc">
+                            ส่งนักศึกษาร่วมฝึกงานปฏิบัติงานจริงในบริษัทพัฒนาซอฟต์แวร์และคลาวด์คอนเนคในกรุงเทพฯ และภาคใต้
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section-container" id="contact">
+            <div class="container">
+                <div class="contact-wrapper">
+                    <div class="contact-grid">
+                        <div>
+                            <span class="section-subtitle">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                                </svg>
+                                ข้อมูลการติดต่อ
+                            </span>
+                            <h3
+                                style="font-family: var(--font-heading); font-size: 1.8rem; font-weight: 800; margin-bottom: 12px;">
+                                ติดต่อแผนกวิชาเทคโนโลยีสารสนเทศ</h3>
+                            <p style="color: var(--text-muted); font-size: 0.95rem;">หากต้องการสอบถามข้อมูลหลักสูตร
+                                การสมัครเรียน หรือความร่วมมือทางวิชาการ สามารถติดต่อได้ตามช่องทางด้านล่าง</p>
+
+                            <div class="contact-info-list">
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2">
+                                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                            <circle cx="12" cy="10" r="3"></circle>
+                                        </svg>
+                                    </div>
+                                    <div class="contact-item-text">
+                                        <h5>สถานที่ตั้ง</h5>
+                                        <p>วิทยาลัยอาชีวศึกษานครศรีธรรมราช เลขที่ 1373 ถนนราชดำเนิน ตำบลคลัง
+                                            อำเภอเมืองนครศรีธรรมราช จังหวัดนครศรีธรรมราช 80000</p>
+                                    </div>
+                                </div>
+
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2">
+                                            <path
+                                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                                        </svg>
+                                    </div>
+                                    <div class="contact-item-text">
+                                        <h5>หมายเลขโทรศัพท์</h5>
+                                        <p>075-356-156 (สำนักงานวิทยาลัยอาชีวศึกษานครศรีธรรมราช)</p>
+                                    </div>
+                                </div>
+
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2">
+                                            <path
+                                                d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                            </path>
+                                            <polyline points="22,6 12,13 2,6"></polyline>
+                                        </svg>
+                                    </div>
+                                    <div class="contact-item-text">
+                                        <h5>อีเมลติดต่อ</h5>
+                                        <p>info@nvc.ac.th / it.nvc@gmail.com</p>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
 
-                        <div class="feature-card" id="feature-card-2">
-                            <div class="feature-icon">
-                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <circle cx="12" cy="12" r="10"/>
-                                    <polygon points="10 8 16 12 10 16 10 8"/>
+                        <div class="college-map-box">
+                            <div class="college-map-icon">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"></polygon>
+                                    <line x1="8" y1="2" x2="8" y2="18"></line>
+                                    <line x1="16" y1="6" x2="16" y2="22"></line>
                                 </svg>
                             </div>
-                            <h3 class="feature-title">Dynamic Interactive Glow</h3>
-                            <p class="feature-desc">มีไฟ Glow Pill เลื่อนตามการเลื่อนเมาส์บน Navbar แบบเรียลไทม์ พร้อม Ambient Lighting</p>
-                        </div>
-
-                        <div class="feature-card" id="feature-card-3">
-                            <div class="feature-icon">
-                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
-                                    <line x1="8" y1="21" x2="16" y2="21"/>
-                                    <line x1="12" y1="17" x2="12" y2="21"/>
+                            <h4 style="font-family: var(--font-heading); font-weight: 700; margin-bottom: 8px;">
+                                แผนที่วิทยาลัยอาชีวศึกษานครศรีธรรมราช</h4>
+                            <p style="color: var(--text-muted); font-size: 0.88rem; margin-bottom: 20px;">
+                                ตั้งอยู่ใจกลางเมืองนครศรีธรรมราช ริมถนนราชดำเนิน ตรงข้ามสนามหน้าเมือง</p>
+                            <a href="https://maps.google.com/?q=วิทยาลัยอาชีวศึกษานครศรีธรรมราช" target="_blank"
+                                class="btn btn-primary" style="font-size: 0.88rem; padding: 10px 22px;">
+                                <span>เปิดใน Google Maps</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                                    <polyline points="7 7 17 7 17 17"></polyline>
                                 </svg>
-                            </div>
-                            <h3 class="feature-title">Docker Ready Server</h3>
-                            <p class="feature-desc">รันบน Node.js Backend Server พร้อมระบบ Static Asset Routing เต็มรูปแบบ</p>
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -171,11 +727,12 @@
     <!-- Footer -->
     <footer class="site-footer">
         <div class="container">
-            <p>© 2026 Docker Test Application. Built with Passion & Premium Aesthetics.</p>
+            <p>© 2026 แผนกวิชาเทคโนโลยีสารสนเทศ วิทยาลัยอาชีวศึกษานครศรีธรรมราช | พัฒนาโดย ธินกร ริยาพันธ์</p>
         </div>
     </footer>
 
     <!-- Script -->
     <script src="js/nav.js"></script>
 </body>
+
 </html>
